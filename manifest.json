@@ -1,96 +1,12 @@
 {
-  "name": "maru-search",
-  "label": "MaRu Search",
+  "name": "get-map-links",
   "type": "widget",
-  "version": "1.20.0",
+  "label": "Map Link Opener",
+  "version": "1.0.0",
   "exbVersion": "1.20.0",
+  "description": "Open external map links by clicking map",
   "author": "Risto Ülem, Saue Vallavalitsus",
-  "description": "Custom MaRu address search widget based on ArcGIS Experience Builder Search widget.",
-  "copyright": "",
-  "publishMessages": [
-    {
-      "messageType": "DATA_RECORDS_SELECTION_CHANGE",
-      "messageCarryData": "BOTH_DATA_SOURCE"
-    },
-    {
-      "messageType": "DATA_RECORD_SET_CHANGE",
-      "messageCarryData": "OUTPUT_DATA_SOURCE"
-    },
-    {
-      "messageType": "DATA_SOURCE_FILTER_CHANGE",
-      "messageCarryData": "BOTH_DATA_SOURCE"
-    }
-  ],
-  "license": "http://www.apache.org/licenses/LICENSE-2.0",
-  "defaultSize": {
-    "width": 400,
-    "height": 34,
-    "autoHeight": true
-  },
   "properties": {
-    "hasSettingPage": true,
-    "canGenerateMultipleOutputDataSources": true,
-    "defaultInControllerUx": "offPanel",
-    "canCrossLayoutBoundary": true
-  },
-  "urlParameters": [
-    {
-      "name": "search_status",
-      "label": "Search status"
-    }
-  ],
-  "extensions": [
-    {
-      "name": "appConfigOperations",
-      "point": "APP_CONFIG_OPERATIONS",
-      "uri": "tools/app-config-operations"
-    },
-    {
-      "name": "builderOperations",
-      "point": "BUILDER_OPERATIONS",
-      "uri": "tools/builder-operations"
-    }
-  ],
-  "translatedLocales": [
-    "en",
-    "ar",
-    "bg",
-    "bs",
-    "ca",
-    "cs",
-    "da",
-    "de",
-    "el",
-    "es",
-    "et",
-    "fi",
-    "fr",
-    "he",
-    "hr",
-    "hu",
-    "id",
-    "it",
-    "ja",
-    "ko",
-    "lt",
-    "lv",
-    "no",
-    "nl",
-    "pl",
-    "pt-br",
-    "pt-pt",
-    "ro",
-    "ru",
-    "sk",
-    "sl",
-    "sr",
-    "sv",
-    "th",
-    "tr",
-    "zh-cn",
-    "uk",
-    "vi",
-    "zh-hk",
-    "zh-tw"
-  ]
+    "hasSettingPage": true
+  }
 }
